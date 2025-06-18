@@ -1,0 +1,20 @@
+metadb:
+  host: 127.0.0.1
+  port: 3306
+  user: root
+  password: **************1.
+  base: chengken.starrocks_information_connections
+
+default:
+  url: http://xxx:8877  #api授权接口地址
+  enckey: xxx #api授权接口密钥
+  token: xxx #api授权接口token
+  native_api: /setui #api授权接口 native授权接口
+  ranger_api: /ranger/setui #api授权接口 ranger授权接口
+  ranger:
+    url: http://xxx:6080 #ranger api
+    proxy:  #需要代理的填这里，没有代理可不填
+    basicauth_user: admin #ranger 账号
+    basicauth_pass: admin #ranger 密码
+    mark: api_dict_ # policy label
+
