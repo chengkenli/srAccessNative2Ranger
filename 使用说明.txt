@@ -1,0 +1,4 @@
+
+这是通过授权接口拓展出来的工具，授权接口可以看@https://forum.mirrorship.cn/t/topic/18753
+
+.srAccessNative2Ranger.yaml需正确填写。
